@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<translations>
+  <en-GB>
+   <name>PDF Match Report</name>
+  </en-GB>
+  <fr-FR>
+   <name>Rapport de match PDF</name>
+  </fr-FR>
+  <es-ES>
+   <name>Informe de partido en PDF</name>
+  </es-ES>
+  <de-DE>
+   <name>PDF-Spielbericht</name>
+  </de-DE>
+  <it-IT>
+   <name>Rapporto partita PDF</name>
+  </it-IT>
+</translations>
+

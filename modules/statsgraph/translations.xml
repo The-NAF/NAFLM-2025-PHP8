@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<translations>
+
+<en-GB>
+<name>Graphical statistics</name>
+</en-GB>
+
+<es-ES>
+<name>Estadísticas gráficas</name>
+</es-ES>
+
+<fr-FR>
+<name>Graphiques</name>
+</fr-FR>
+
+<de-DE>
+<name>Grafische Statistiken</name>
+</de-DE>
+
+<it-IT>
+<name>Statistiche grafiche</name>
+</it-IT>
+
+</translations>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<translations>
+<en-GB>
+
+<name>Team strength compare</name>
+<cmp>Compare</cmp>
+
+</en-GB>
+<fr-FR>
+
+<name>Comparateur d'&amp;eacute;quipe</name>
+<cmp>Comparer</cmp>
+
+</fr-FR>
+<es-ES>
+
+<name>Comparar equipos</name>
+<cmp>Comparar</cmp>
+
+</es-ES>
+<de-DE>
+
+<name>Teamvergleich</name>
+<cmp>Vergleichen</cmp>
+
+</de-DE>
+<it-IT>
+
+<name>Confronto squadre</name>
+<cmp>Confronta</cmp>
+
+</it-IT>
+</translations>

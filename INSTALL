@@ -1,0 +1,11 @@
+-------
+INSTALL
+-------
+
+Copy all files, edit the settings.php file with your mySQL details and then run /install.php from a browser.
+
+---------
+UPGRADING
+---------
+
+NAFLM 2025 is a new, separate version from 2020 and cannot be used to upgrade the previous version, please install it separately.
