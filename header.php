@@ -73,8 +73,8 @@ $credits = array(	'Pierluigi Masia',
 					'Goiz Ruiz de Gopegui',
 					'Ryan Williams',
 					'Ian Williams');
-define('NAFLM_VERSION', '2025.7');
-define('NAFLM_BUILD_DATE', '20th September 2026');
+define('NAFLM_VERSION', '2025.7.1');
+define('NAFLM_BUILD_DATE', '22nd September 2026');
 define('CONTENT_VERSION', 'Blood Bowl 2025 - Third Season');
 define('CONTENT_DETAIL', 'Blood Bowl 2025 and up to and including Spike! #22');
 define('CONTENT_DATE', 'September 2026 (PHP 8.4)');
