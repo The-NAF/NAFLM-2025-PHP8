@@ -45,6 +45,7 @@ define('T_RACE_KHORNE',  		28);
 define('T_RACE_GNOME',  		29);
 define('T_RACE_BRETONNIAN',  	30);
 define('T_RACE_HIGH_ELVES',  	31);
+define('T_RACE_NIGHT_GOBLIN', 	32);
 
 // Race structure
 $DEA = array (
@@ -3615,6 +3616,130 @@ $DEA = array (
             )
         )
     ),
+    'Night Goblin'    => array (
+        'other'    			=> array (
+            'rr_cost' 		=> 70000,
+            'bigguy_qty' 	=> 1,
+            'ca_qty' 		=> 0,
+			'bz_qty' 		=> 0,
+            'rn_qty' 		=> 0,
+            'th_qty' 		=> 0,
+            'bk_qty' 		=> 0,
+            'sp_qty' 		=> 0,
+			'format'		=> 'BB',
+            'tier' 			=> 4, // TODO confirm NAF tier (placeholder, same as Goblin)
+            'sevens_tier' 	=> 4, // TODO confirm NAF Sevens tier (placeholder, same as Goblin)
+            'team_league' 	=> array (7), # Underworld Challenge
+            'special_rules' => array (11), # Bribery and Corruption
+            'fav_rules' 	=> array (),
+            'icon' 			=> 'nightgoblin.png',
+            'race_id' 		=> T_RACE_NIGHT_GOBLIN, # (Night Goblin - Spike! 23)
+        ),
+        'players'    => array (
+            'Night Goblin Lineman'    		=> array (
+                'ma'            		=> 6,
+                'st'            		=> 2,
+                'ag'            		=> 3,
+                'pa'            		=> 4,
+                'av'            		=> 8,
+                'def'        			=> array (23, 104, 10, 108, 17),
+                'norm'        			=> array ('A', 'D'),
+                'doub'        			=> array ('G', 'P', 'S'),
+                'qty'           		=> 16,
+                'cost'          		=> 45000,
+                'keyword'        		=> array (8, 54),
+                'icon'          		=> 'nglineman',
+                'pos_id'        		=> 370,
+                'is_bigguy'        		=> 0,
+                'pos_type'        		=> 'LN',
+            ),
+            'Squig Herder'    		=> array (
+                'ma'            		=> 6,
+                'st'            		=> 2,
+                'ag'            		=> 3,
+                'pa'            		=> 5,
+                'av'            		=> 8,
+                'def'        			=> array (23, 72, 4, 167, 108),
+                'norm'        			=> array ('A', 'D'),
+                'doub'        			=> array ('G', 'P', 'S'),
+                'qty'           		=> 2,
+                'cost'          		=> 55000,
+                'keyword'        		=> array (8, 56),
+                'icon'          		=> 'squigherder',
+                'pos_id'        		=> 371,
+                'is_bigguy'        		=> 0,
+                'pos_type'        		=> 'SP',
+            ),
+            'Squig Hopper'    		=> array (
+                'ma'            		=> 7,
+                'st'            		=> 3,
+                'ag'            		=> 3,
+                'pa'            		=> 4,
+                'av'            		=> 8,
+                'def'        			=> array (23, 24, 81, 116, 166),
+                'norm'        			=> array ('A', 'D'),
+                'doub'        			=> array ('G', 'P', 'S'),
+                'qty'           		=> 2,
+                'cost'          		=> 80000,
+                'keyword'        		=> array (8, 56, 35),
+                'icon'          		=> 'squighopper',
+                'pos_id'        		=> 372,
+                'is_bigguy'        		=> 0,
+                'pos_type'        		=> 'SP',
+            ),
+            'Squig Wrangler'    		=> array (
+                'ma'            		=> 3,
+                'st'            		=> 7,
+                'ag'            		=> 3,
+                'pa'            		=> 0,
+                'av'            		=> 8,
+                'def'        			=> array (91, 100, 166, 108),
+                'norm'        			=> array ('D', 'S'),
+                'doub'        			=> array ('A', 'G'),
+                'qty'           		=> 2,
+                'cost'          		=> 70000,
+                'keyword'        		=> array (8, 56, 35),
+                'icon'          		=> 'squigwrangler',
+                'pos_id'        		=> 373,
+                'is_bigguy'        		=> 0,
+                'pos_type'        		=> 'SP',
+            ),
+            'Cave Squig'    		=> array (
+                'ma'            		=> 6,
+                'st'            		=> 4,
+                'ag'            		=> 3,
+                'pa'            		=> 0,
+                'av'            		=> 9,
+                'def'        			=> array (5, 24, 81, 100, 116, 166),
+                'norm'        			=> array (),
+                'doub'        			=> array ('A', 'D', 'G', 'S'),
+                'qty'           		=> 2,
+                'cost'          		=> 85000,
+                'keyword'        		=> array (56, 35),
+                'icon'          		=> 'cavesquig',
+                'pos_id'        		=> 374,
+                'is_bigguy'        		=> 0,
+                'pos_type'        		=> 'SP',
+            ),
+            'Trained Troll'    		=> array (
+                'ma'            		=> 4,
+                'st'            		=> 5,
+                'ag'            		=> 5,
+                'pa'            		=> 5,
+                'av'            		=> 10,
+                'def'        			=> array (90, 54, 97, 102, 103, 110),
+                'norm'        			=> array ('S'),
+                'doub'        			=> array ('A', 'G', 'P'),
+                'qty'           		=> 1,
+                'cost'          		=> 115000,
+                'keyword'        		=> array (50, 22),
+                'icon'          		=> 'troll1',
+                'pos_id'        		=> 375,
+                'is_bigguy'        		=> 1,
+                'pos_type'        		=> 'BG',
+            )
+        )
+    ),
 );
 // Create race ID index (key:val = id:race_name).
 $raceididx = array();
@@ -3770,6 +3895,7 @@ $playerkeywordsarray    = array (
         32 => 'Skink',
         33 => 'Spite',
         34 => 'Zoat',
+        35 => 'Squig',
     ),
     'P'    => array (       
         50  => 'Big Guy',
@@ -5165,7 +5291,9 @@ $skillarray    = array (
         162 => 'Hatred Zombie',
         163 => 'Loner 2plus',
         164 => 'Unsteady',
-        165 => 'Hatred Big Guy'
+        165 => 'Hatred Big Guy',
+        166 => 'Squig Rage',
+        167 => 'Squig Restraint'
     ),
 );
 // Create skill ID index (key:val = id:skill_name).

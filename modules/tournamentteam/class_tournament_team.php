@@ -264,6 +264,7 @@ class TournamentTeam implements ModuleInterface
 		// Check Insignificant rule
 		$players_with_insignificant = 0;
 		$players_without_insignificant = 0;
+		$race_name = $team_data['race_name'];
 
 		foreach ($team_data['players'] as $player) {
 			$position = $player['position'];
@@ -272,13 +273,13 @@ class TournamentTeam implements ModuleInterface
 			if ($player['is_star']) {
 				$star_name = substr($position, 5);
 				if (isset($stars[$star_name]['def']) && is_array($stars[$star_name]['def'])) {
-					if (in_array(134, $stars[$star_name]['def'])) {  // 134 is Insignificant (105 is Secret Weapon - was checking the wrong skill id)
+					if (in_array(134, $stars[$star_name]['def'])) {  // 134 is Insignificant
 						$has_insignificant = true;
 					}
 				}
 			} else {
-				if (isset($DEA[$team_data['race_name']]['players'][$position]['def']) && is_array($DEA[$team_data['race_name']]['players'][$position]['def'])) {
-					if (in_array(134, $DEA[$team_data['race_name']]['players'][$position]['def'])) {  // 134 is Insignificant (105 is Secret Weapon - was checking the wrong skill id)
+				if (isset($DEA[$race_name]['players'][$position]['def']) && is_array($DEA[$race_name]['players'][$position]['def'])) {
+					if (in_array(134, $DEA[$race_name]['players'][$position]['def'])) {  // 134 is Insignificant
 						$has_insignificant = true;
 					}
 				}
@@ -4508,6 +4509,7 @@ table.builder-table td {
 					<option value="-1">-- Select Race --</option>
 		<?php
 				foreach ($raceididx as $rid => $rname) {
+					if ($rid == T_RACE_HIGH_ELF) continue; // High Elf Team of Legend - obsolete, not offered
 					$selected = ($rid == $race_id) ? 'selected' : '';
 					$race_trans = $lng->getTrn('race/'.strtolower(str_replace(' ','', $rname)));
 					echo "<option value='$rid' $selected>$race_trans</option>\n";
@@ -6373,3 +6375,4 @@ class TournamentTeamPDF implements ModuleInterface
 		exit;
 	}
 }
+
